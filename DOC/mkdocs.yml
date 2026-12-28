@@ -1,0 +1,72 @@
+site_name: EASY-CODING
+site_description: 编程基础与 C、C++、Python 三门独立教程。
+site_author: Shuaiwen Cui
+repo_name: GitHub
+repo_url: https://github.com/Shuaiwen-Cui/EASY-CODING
+edit_uri: ""
+dev_addr: 127.0.0.1:8765
+copyright: EASY-CODING · Shuaiwen Cui
+theme:
+  name: material
+  language: zh
+  font: false
+  logo: static/logo.svg
+  favicon: static/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: 切换至深色
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: 切换至浅色
+plugins:
+  - search:
+      lang: [en]
+      # Keep common course terms together, e.g. 数组 and 函数 should not match on 数 alone.
+      separator: '[\s\u200b\-_,.:!=?()\[\]/，。！？；：、的与和]+|(?<=[\u3400-\u9fff])(?=变量|赋值|条件|判断|分支|循环|数组|遍历|下标|函数|参数|传递|返回|调用|温度|读数|输入|输出|打印|运行|编译|终端|代码|示例|语法|练习|数据|字符串|指针|队列|链表|栈|堆|二叉树|递归|文件|类型|前缀和|二分|查找|排序|算法|搜索|字典|列表|引用|内存|滑动|矩阵|项目|集合|异常|结构体|动态规划|迭代器)'
+hooks:
+  - course.py
+watch:
+  - ../examples
+  - course.py
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - toc:
+      permalink: true
+      toc_depth: 2
+extra_css:
+  - static/trace.css
+  - static/diagrams.css
+extra_javascript:
+  - static/diagrams.js
+  - static/trace.js
+extra:
+  generator: false
+# course.py builds the four tabs and chapter order from lesson metadata.

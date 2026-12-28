@@ -1,0 +1,102 @@
+/* Use the active Material palette for the memory and recursion diagrams. */
+.lesson-figure,.call-map {width:min(100%,24rem);margin:auto;text-align:center}
+.fig-caption,.fig-detail,.stack-info,.stack-result {font:600 .75rem/1.5 var(--md-code-font);color:var(--accent)}
+.fig-caption {margin:0 0 .78rem}
+.fig-detail {margin-top:.5rem}
+.mem-box,.heap-block,.call-frame,.call-guide {background:var(--paper);border:1px solid var(--line);border-radius:.24rem}
+.mem-box {display:grid;justify-content:center;align-content:center;padding:.4rem .15rem;gap:.1rem;min-width:0;min-height:3.4rem}
+.mem-box small,.lesson-figure small,.call-map small {font:normal .72rem/1.4 var(--md-code-font);color:var(--ink)}
+.mem-box b {font-size:1rem}
+.mem-box small:empty {display:none}
+.lesson-figure .lit,.call-frame.lit,.heap-items .lit {background:var(--tint);color:var(--accent);border-color:var(--accent)}
+.lesson-figure .lit small,.call-frame.lit small {color:inherit}
+.mem-box.pending.lit {color:var(--ink);outline:2px dashed var(--accent);outline-offset:-2px}
+.mem-arrow {color:var(--accent);display:grid;place-items:center;font:600 1.15rem/1 var(--md-code-font)}
+.mem-box.pending,.heap-block.pending {border-style:dashed;color:var(--sub);background:var(--soft)}
+.heap-block.expired,.mem-box.expired {
+  color:var(--sub);border-style:dashed;
+  background:repeating-linear-gradient(135deg,var(--soft) 0 5px,var(--paper) 5px 10px)
+}
+.mem-box.expired b,.mem-box.pending b {font-size:.76rem}
+.address-map,.arguments-map {display:grid;gap:.45rem 0;align-items:stretch}
+.address-map {grid-template-columns:1.25fr 1fr}
+.address-source {display:grid;grid-template-columns:3fr 1fr;grid-area:1/1}
+.point-b .address-source {grid-row:2}
+.address-a {grid-area:1/2}
+.address-b {grid-area:2/2}
+.arguments-map {grid-template-columns:2.35fr 1fr 2.35fr}
+.wires {grid-area:2/2/4/3;position:relative}
+.wires svg {position:absolute;inset:0;width:100%;height:100%}
+.wires g {color:var(--sub)}
+.wires g.selected {color:var(--accent)}
+.wires path {fill:none;stroke:currentColor;stroke-width:1.7;vector-effect:non-scaling-stroke}
+.wires polygon {fill:currentColor}
+.arguments-map .mem-box b {font-size:.9rem}
+.array-map {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.28rem}
+.mem-index {display:grid;gap:.12rem;grid-template-rows:1.2rem 2.1rem 1rem 1.15rem}
+.mem-index .mem-box {min-height:0;background:var(--soft)}
+.mem-index.in-range .mem-box:not(.lit) {background:var(--tint);border-color:var(--accent);color:var(--accent)}
+.mem-index.in-range .mem-box.lit {color:var(--paper);background:var(--accent)}
+.mem-index strong {color:var(--accent);line-height:1rem}
+.mem-index.in-range small:last-child {color:var(--accent)}
+.fig-detail.invalid {color:var(--ink);text-decoration:underline dashed;text-underline-offset:.22em}
+.heap-map,.heap-ref {display:grid;align-items:stretch}
+.heap-map {grid-template-columns:2fr 3fr;min-height:7.4rem}
+.heap-refs {display:grid;align-content:center;gap:.45rem}
+.heap-ref {grid-template-columns:3fr 1fr}
+.heap-block {display:grid;align-content:center;background:var(--soft);gap:.4rem;padding:.55rem .4rem;line-height:1.4}
+.heap-items {display:flex;gap:.24rem}
+.heap-items .mem-box {flex:1}
+.heap-block small {white-space:nowrap}
+.practice .lab-controls,.practice .lab-actions {display:flex;align-items:center;justify-content:center}
+.practice .lab-choices {display:grid;gap:.45rem;padding:.72rem .5rem 0}
+.practice .lab-controls {gap:.3rem;flex-wrap:wrap}
+.practice .lab-actions {padding:0 .35rem .68rem}
+.practice .diagram {padding-block:.82rem;min-height:0}
+.practice .lab-actions button:first-child:not([aria-pressed]):not(:disabled) {background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+.practice[data-lab="memory"] .lab-actions button,.trace[data-lab="slice"] .lab-controls button {min-width:1.9rem}
+.practice .lab-controls span {font-family:var(--md-text-font)}
+.practice .explain {border-top:1px solid var(--line)}
+.practice .trace-top span {color:var(--sub);font-size:.67rem}
+.practice .lab-choices button {font-family:var(--md-code-font)}
+.practice button[aria-pressed=true]:disabled {opacity:1}
+.stack-info,.call-frame,.call-guide {display:flex;justify-content:space-between;align-items:center}
+.stack-info {padding:0 .3rem .38rem}
+.stack-info span {font-weight:400;color:var(--sub)}
+.call-frames {display:flex;flex-direction:column;gap:.22rem}
+.call-frame,.call-guide {padding:.25rem .55rem;background:var(--soft);min-height:1.94rem;font:normal .74rem/1.25 var(--md-code-font)}
+.call-frames b {flex:1;text-align:left;font-weight:500}
+.call-frames b:last-child {text-align:right}
+.call-frame.lit b {font-weight:700}
+.call-guide {background:var(--paper);border-style:dashed}
+.call-guide,.call-guide small {color:var(--sub)}
+.stack-result {margin-top:.45rem;border-top:2px solid var(--line);padding:.45rem .15rem;color:var(--ink)}
+.call-map samp {display:block;background:var(--tint);color:var(--accent);padding:.35rem .12rem;border-radius:.2rem;font-size:.75rem}
+.network line.call-path {stroke:var(--accent);stroke-width:3.4;stroke-linecap:round}
+.trace[data-lesson="dfs"] .state-cards .slot b {font-size:.82rem}
+@media (max-width:42em) {
+  .lesson-figure small,.call-map small,.stack-info,.stack-result,.fig-caption,.fig-detail {font-size:.68rem}
+  .trace.practice button {font-size:.69rem;padding:.25rem .39rem}
+  .trace.practice .lab-choices button {font-size:.66rem}
+  .mem-box b,.arguments-map .mem-box b {font-size:.86rem}
+  .call-frame,.call-guide {padding:.25rem .38rem;font-size:.7rem}
+  .heap-block {padding-inline:.25rem}
+  .trace[data-lesson="dfs"] .state-cards:has(> :nth-child(3):last-child) {grid-template-columns:1.45fr 1.45fr .75fr}
+  .trace[data-lesson="dfs"] .state-cards .slot b {font-size:.68rem}
+}
+@media (max-width:23em) {
+  .trace .trace-options {gap:.16rem}
+  .trace .trace-options button {min-width:1.54rem;padding-inline:.34rem}
+  .trace[data-lab="slice"] .lab-controls {gap:.2rem}
+  .trace[data-lab="slice"] .lab-controls button {min-width:1.65rem}
+  .trace .mem-arrow {font-size:.88rem}
+  .trace .lesson-figure small,.trace .call-frame,.trace .call-guide,.trace .call-map small {font-size:.62rem}
+  .trace .mem-box.expired b,.trace .mem-box.pending b {font-size:.65rem}
+  .trace.practice .lab-choices button {font-size:.65rem;padding-inline:.25rem}
+  .trace[data-lab="resize"] .lab-actions button {font:normal .62rem/1.4 var(--md-code-font);white-space:normal;min-width:2.35rem}
+  .trace .heap-block small {white-space:normal}
+  .trace .call-map samp {font-size:.68rem}
+}
+@media(prefers-reduced-motion:no-preference){
+  .trace .mem-box.lit b,.call-frame.lit {animation:enter .24s ease-out}
+}
