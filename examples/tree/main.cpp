@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 遍历结果中的下标
+#include <iostream>  // 用 cout 输出前序遍历结果
+#include <vector>  // 用 vector 记录结点的访问顺序
 
 struct Node {
     int value;

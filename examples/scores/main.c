@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出有效人数、及格人数和平均分
 
 int main(void) {
     int scores[] = {-1, 60, 90, 105, 75};

@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cin 读行列数，cout 输出座位数
 
 int main() {
     int rows = 0, cols = 0;

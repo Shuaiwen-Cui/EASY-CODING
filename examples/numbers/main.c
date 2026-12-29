@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出整数商、余数和平均值
 
 int main(void) {
     int pieces = 0x0A;

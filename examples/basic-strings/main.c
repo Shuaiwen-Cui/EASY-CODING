@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h>  // printf 输出拆开的型号和编号
+#include <string.h>  // strlen 求字符串长度，确定查找范围
 
 int main(void) {
     char name[] = "NODE-07";

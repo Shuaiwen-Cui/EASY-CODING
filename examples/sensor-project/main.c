@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出统计报告，puts 提示没有数据
 
 struct Report {
     int count, missing, hot;

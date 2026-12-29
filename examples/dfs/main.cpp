@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示顶点编号
+#include <iostream>  // 用 cout 输出连通分量个数
+#include <vector>  // 用 vector 保存邻接表和访问标记
 
 using Graph = std::vector<std::vector<int>>;
 

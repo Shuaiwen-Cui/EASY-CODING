@@ -1,8 +1,8 @@
-#include <algorithm>
-#include <cstddef>
-#include <iostream>
-#include <stack>
-#include <string>
+#include <algorithm>  // 用 max 更新最大嵌套深度
+#include <cstddef>  // 用 size_t 记录括号嵌套深度
+#include <iostream>  // 用 cout 输出深度或错误提示
+#include <stack>  // 用 stack 保存尚未配对的左括号
+#include <string>  // 用 string 保存待检查的括号序列
 
 int main() {
     const std::string text = "(()())";

@@ -1,8 +1,8 @@
-#include <deque>
-#include <iostream>
-#include <string>
-#include <tuple>
-#include <utility>
+#include <deque>  // 用 deque 在队首和队尾添加任务
+#include <iostream>  // 用 cout 输出首个任务和耗时
+#include <string>  // 用 string 保存打印任务的名称
+#include <tuple>  // 用 make_tuple 汇总任务和耗时
+#include <utility>  // 用 pair 配对任务名与耗时
 
 int main() {
     std::deque<std::pair<std::string, int>> jobs;

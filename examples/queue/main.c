@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // putchar 逐个输出出队的任务编号
 
 enum { CAPACITY = 3 };
 

@@ -1,6 +1,6 @@
-#include <algorithm>
-#include <iostream>
-#include <vector>
+#include <algorithm>  // 提供排序、计数和查找算法
+#include <iostream>  // 用 cout 输出查找位置和次数
+#include <vector>  // 用 vector 保存各项报价
 
 int main() {
     std::vector<int> prices = {8, 3, 8, 12};

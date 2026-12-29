@@ -1,7 +1,7 @@
-#include <algorithm>
-#include <iostream>
-#include <limits>
-#include <vector>
+#include <algorithm>  // 用 sort 按结束时间排列会议
+#include <iostream>  // 用 cout 输出能安排的会议数
+#include <limits>  // 用 numeric_limits 取整数下限
+#include <vector>  // 用 vector 保存各场会议的起止时间
 
 struct Meeting {
     int start;

@@ -1,5 +1,5 @@
-#include <initializer_list>
-#include <iostream>
+#include <initializer_list>  // 用初始化列表提供每笔库存变动
+#include <iostream>  // 用 cout 输出库存和拒绝的订单数
 
 int main() {
     int stock = 5;

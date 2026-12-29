@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出有效读数的条数和总和
 
 int main(void) {
     int values[] = {20, -1, 25, 28, 0, 99};

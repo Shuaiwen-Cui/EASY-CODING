@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出整箱数和散件数
 
 void pack(int items, int capacity, int *full, int *rest) {
     *full = items / capacity;

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出固定长度窗口的最大和
 
 int main(void) {
     int a[] = {2, 1, 5, 1, 3};

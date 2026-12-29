@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示查找区间的边界
+#include <iostream>  // 用 cout 输出首个符合条件的位置
+#include <vector>  // 用 vector 保存有序整数
 
 int main() {
     const std::vector<int> a = {1, 3, 3, 3, 8};

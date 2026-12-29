@@ -1,6 +1,6 @@
-#include <iostream>
-#include <sstream>
-#include <string>
+#include <iostream>  // 用 cout 输出计算结果或错误提示
+#include <sstream>  // 用 istringstream 读取算式和整数
+#include <string>  // 用 string 保存数字文本和运算符
 
 bool read_number(std::istream& input, int& value) {
     std::string token;

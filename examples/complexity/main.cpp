@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示区间边界和中点
+#include <iostream>  // 用 cout 对比三种方法的访问次数
+#include <vector>  // 用 vector 保存待查找的有序数据
 
 int main() {
     const std::vector<int> a = {2, 4, 6, 8, 10, 12, 14, 16};

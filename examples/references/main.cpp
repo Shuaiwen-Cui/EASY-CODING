@@ -1,5 +1,5 @@
-#include <iostream>
-#include <vector>
+#include <iostream>  // 用 cout 对比加分前后的总分
+#include <vector>  // 用 vector 保存可逐项修改的分数
 
 int sum(const std::vector<int>& values) {
     int total = 0;

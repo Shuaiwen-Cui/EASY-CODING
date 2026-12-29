@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出变量的值和通过指针读到的值
 
 int main(void) {
     int reading = 18;

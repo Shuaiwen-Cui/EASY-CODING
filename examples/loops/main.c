@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出累加结果
 
 int main(void) {
     int total = 0;

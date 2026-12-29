@@ -1,4 +1,4 @@
-from statistics import mean
+from statistics import mean  # 计算一行测量值的平均数
 
 
 def average(text, *, digits=1):

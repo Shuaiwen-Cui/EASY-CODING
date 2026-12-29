@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h>  // printf 输出标签及其长度
+#include <string.h>  // strcspn 定位换行符，strlen 计算字符串长度
 
 int main(void) {
     char label[] = "NODE-07\n";

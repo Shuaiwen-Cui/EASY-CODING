@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出上楼梯的总走法数
 
 int main(void) {
     enum { N = 4 };

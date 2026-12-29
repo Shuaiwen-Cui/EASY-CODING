@@ -1,7 +1,7 @@
-#include <algorithm>
-#include <cmath>
-#include <iostream>
-#include <vector>
+#include <algorithm>  // 用 sort 按自定义规则排列读数
+#include <cmath>  // 用 abs 计算温度差的绝对值
+#include <iostream>  // 用 cout 输出排序后的读数
+#include <vector>  // 用 vector 保存待排序的温度
 
 int main() {
     std::vector<int> readings = {24, 21, 15, 19};

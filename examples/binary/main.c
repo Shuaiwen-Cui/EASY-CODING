@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出第一个不小于目标值的下标
 
 size_t lower_bound(const int a[], size_t n, int target) {
     size_t left = 0, right = n;

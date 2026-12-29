@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出满盒数、余数和总盒数
 
 int main(void) {
     int pieces = 10;

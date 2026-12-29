@@ -1,8 +1,8 @@
-#include <cctype>
-#include <iostream>
-#include <string>
-#include <unordered_map>
-#include <vector>
+#include <cctype>  // 用 tolower 将英文字母转成小写
+#include <iostream>  // 用 cout 输出单词及出现次数
+#include <string>  // 用 string 保存原文和当前单词
+#include <unordered_map>  // 用 unordered_map 统计单词次数
+#include <vector>  // 用 vector 记录单词首次出现的顺序
 
 int main() {
     const std::string text = "Red, blue red! BLUE red.";

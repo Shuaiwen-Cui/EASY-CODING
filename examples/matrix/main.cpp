@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示排号和区域下标
+#include <iostream>  // 用 cout 输出每排的空位总数
+#include <vector>  // 用嵌套的 vector 分排保存空位数
 
 int main() {
     std::vector<std::vector<int>> seats = {

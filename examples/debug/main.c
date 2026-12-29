@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出查找得到的下标
 
 int find(const int values[], int length, int target) {
     for (int i = 0; i < length; i++) {

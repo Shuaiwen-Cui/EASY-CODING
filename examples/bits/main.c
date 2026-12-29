@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出标志位和补码解码结果
 
 int main(void) {
     unsigned flags = 1u;

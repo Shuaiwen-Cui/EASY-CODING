@@ -1,4 +1,4 @@
-from collections import deque
+from collections import deque  # 让先发现的站点先出队，按距离逐层搜索
 
 edges = [(0, 1), (0, 2), (1, 3), (2, 3)]
 neighbors = [[] for _ in range(5)]

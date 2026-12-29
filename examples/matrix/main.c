@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 逐行输出各行的和
 
 int main(void) {
     int sales[2][3] = {{1, 2, 3}, {4, 5, 6}};

@@ -1,7 +1,7 @@
-#include <cstddef>
-#include <iostream>
-#include <string>
-#include <vector>
+#include <cstddef>  // 用 size_t 标记下次选择的起点
+#include <iostream>  // 用 cout 逐个输出字母组合
+#include <string>  // 用 string 保存字母和当前组合
+#include <vector>  // 用 vector 收集选好的组合
 
 void choose(const std::string& letters, std::size_t start,
             std::string& path, std::vector<std::string>& results) {

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出剩余库存和拒绝的订单数
 
 int main(void) {
     int stock = 5;

@@ -1,6 +1,6 @@
-#include <limits.h>
-#include <stdio.h>
-#include <stdlib.h>
+#include <limits.h>  // INT_MIN 是 int 的最小值，用作最早可用时间
+#include <stdio.h>  // printf 输出能安排的会议数
+#include <stdlib.h>  // qsort 按结束时间对会议排序
 
 struct Meeting {
     int start, end;

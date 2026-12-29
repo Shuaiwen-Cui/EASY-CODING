@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h>  // puts 逐行输出查询结果
+#include <string.h>  // strcmp 比较两个联系人姓名是否相同
 
 enum { CAPACITY = 8 };
 

@@ -1,4 +1,4 @@
-import sys
+import sys  # 从标准输入读取一行设备编号和读数
 
 offset = 3
 fields = sys.stdin.readline().split()

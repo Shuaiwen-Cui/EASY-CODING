@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 依次输出排序后的元素
 
 int main(void) {
     int a[] = {5, 2, 4, 2};

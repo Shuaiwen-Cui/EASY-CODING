@@ -1,4 +1,4 @@
-from collections import deque
+from collections import deque  # 让待搜索的格子按入队顺序逐层展开
 
 
 def shortest_path(grid):

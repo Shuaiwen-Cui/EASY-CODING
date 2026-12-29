@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出更新前后的温度
 
 int main(void) {
     int temp = 18;

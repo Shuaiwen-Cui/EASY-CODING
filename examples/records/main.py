@@ -1,4 +1,4 @@
-from collections import namedtuple
+from collections import namedtuple  # 用书名和页数定义图书记录
 
 Book = namedtuple("Book", ["title", "pages"])
 first = Book("Orbits", 96)

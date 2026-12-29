@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 对比两种初值算出的最大值
 
 void compare_max(const int values[], size_t length) {
     if (length == 0) {

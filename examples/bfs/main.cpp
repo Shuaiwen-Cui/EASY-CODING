@@ -1,7 +1,7 @@
-#include <cstddef>
-#include <iostream>
-#include <queue>
-#include <vector>
+#include <cstddef>  // 用 size_t 遍历距离表的下标
+#include <iostream>  // 用 cout 输出各顶点的最短距离
+#include <queue>  // 用 queue 按发现顺序处理顶点
+#include <vector>  // 用 vector 保存邻接表和距离表
 
 using Graph = std::vector<std::vector<int>>;
 

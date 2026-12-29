@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cin 读取产量，cout 输出统计结果
 
 int main() {
     int value = 0, count = 0;

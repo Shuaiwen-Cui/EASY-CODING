@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出两次取出的最小值
 
 // 调用前保证堆底还有空间。
 void push(int heap[], int *size, int x) {

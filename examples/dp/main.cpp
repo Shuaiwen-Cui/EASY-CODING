@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示台阶编号
+#include <iostream>  // 用 cout 输出到达目标的走法数
+#include <vector>  // 用 vector 记录每级台阶的走法数
 
 int main() {
     const std::size_t n = 4;

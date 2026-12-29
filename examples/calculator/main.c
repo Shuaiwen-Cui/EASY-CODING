@@ -1,7 +1,7 @@
-#include <errno.h>
-#include <limits.h>
-#include <stdio.h>
-#include <stdlib.h>
+#include <errno.h>  // 用 errno 和 ERANGE 检查整数转换是否越界
+#include <limits.h>  // 用 LONG_MIN 和 LONG_MAX 检查加减法是否会溢出
+#include <stdio.h>  // printf 输出结果，puts 提示算式无效
+#include <stdlib.h>  // strtol 从算式中读取十进制整数
 
 // 读取一个完整的十进制整数，成功时推进到下一个字符。
 int read_number(const char **cursor, long *value) {

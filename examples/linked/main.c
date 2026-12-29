@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 按链表顺序输出结点值
 
 struct Node {
     char value;

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出结点值，putchar 输出空格和换行
 
 struct Node {
     int value;

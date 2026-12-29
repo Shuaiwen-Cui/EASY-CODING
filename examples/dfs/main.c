@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出连通分量的个数
 
 enum { N = 5 };
 

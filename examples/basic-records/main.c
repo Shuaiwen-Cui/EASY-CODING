@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出最重包裹的信息
 
 struct Parcel {
     const char *id;

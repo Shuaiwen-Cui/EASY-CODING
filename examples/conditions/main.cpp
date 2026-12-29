@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 输出温度对应的提示
 
 int main() {
     int temp = 30;

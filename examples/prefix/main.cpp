@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 遍历原数组下标
+#include <iostream>  // 用 cout 输出两个区间的和
+#include <vector>  // 用 vector 保存原数组和前缀和
 
 int main() {
     const std::vector<int> a = {3, 1, 4, 2};

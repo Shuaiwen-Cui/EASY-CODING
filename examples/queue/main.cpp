@@ -1,5 +1,5 @@
-#include <iostream>
-#include <queue>
+#include <iostream>  // 用 cout 输出任务的处理顺序
+#include <queue>  // 用 queue 按先后顺序处理任务
 
 int main() {
     std::queue<char> tasks;

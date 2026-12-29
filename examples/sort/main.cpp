@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示待插入和移动的位置
+#include <iostream>  // 用 cout 输出排序后的整数
+#include <vector>  // 用 vector 保存并移动待排序的元素
 
 int main() {
     std::vector<int> a = {5, 2, 4, 2};

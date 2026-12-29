@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出订单编号和费用
 
 struct Item {
     char code;

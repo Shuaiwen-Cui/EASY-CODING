@@ -1,8 +1,8 @@
-#include <functional>
-#include <initializer_list>
-#include <iostream>
-#include <queue>
-#include <vector>
+#include <functional>  // 用 greater 让最小值排到堆顶
+#include <initializer_list>  // 用初始化列表提供入堆的整数
+#include <iostream>  // 用 cout 输出最小的两个数
+#include <queue>  // 用 priority_queue 实现小顶堆
+#include <vector>  // 用 vector 存放堆中的元素
 
 int main() {
     // greater 让数值最小的元素处在堆顶。

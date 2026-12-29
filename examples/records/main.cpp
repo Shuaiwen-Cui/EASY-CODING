@@ -1,7 +1,7 @@
-#include <cstddef>
-#include <iostream>
-#include <string>
-#include <vector>
+#include <cstddef>  // 用 size_t 记录最低库存项的下标
+#include <iostream>  // 用 cout 输出货号和剩余库存
+#include <string>  // 用 string 保存商品货号
+#include <vector>  // 用 vector 保存商品库存记录
 
 struct Item {
     std::string code;

@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示行列下标
+#include <iostream>  // 用 cout 输出第二列的总和
+#include <vector>  // 用嵌套的 vector 保存二维读数
 
 int main() {
     const std::vector<std::vector<int>> a = {

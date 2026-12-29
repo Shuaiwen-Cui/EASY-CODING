@@ -1,7 +1,7 @@
-#include <iostream>
-#include <map>
-#include <sstream>
-#include <string>
+#include <iostream>  // 用 cout 输出错误次数和无效行数
+#include <map>  // 用 map 按服务名统计错误次数
+#include <sstream>  // 用 istringstream 逐行解析日志
+#include <string>  // 用 string 保存日志行和各个字段
 
 int main() {
     std::istringstream logs(

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出组合，putchar 输出分隔符
 
 void choose(const char text[], int start, char pair[], int depth, int *printed) {
     if (depth == 2) {

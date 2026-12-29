@@ -1,5 +1,5 @@
-#include <iostream>
-#include <vector>
+#include <iostream>  // 用 cout 核对选中项、末项和长度
+#include <vector>  // 用 vector 演示扩容后重新定位
 
 int main() {
     std::vector<int> ids = {10, 20};

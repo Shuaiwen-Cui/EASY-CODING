@@ -1,6 +1,6 @@
-#include <initializer_list>
-#include <iostream>
-#include <unordered_set>
+#include <initializer_list>  // 用初始化列表提供待查重的整数
+#include <iostream>  // 用 cout 输出首个重复值或缺失提示
+#include <unordered_set>  // 用 unordered_set 记录出现过的数
 
 int main() {
     std::unordered_set<int> seen;

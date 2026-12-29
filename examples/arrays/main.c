@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出最暖那天的序号
 
 int main(void) {
     int t[] = {-8, -3, -6, -3};

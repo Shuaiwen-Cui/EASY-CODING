@@ -1,6 +1,6 @@
-#include <iomanip>
-#include <iostream>
-#include <vector>
+#include <iomanip>  // 用 setprecision 保留一位小数
+#include <iostream>  // 用 cout 输出人数与平均分
+#include <vector>  // 用 vector 保存待筛选的成绩
 
 int main() {
     const std::vector<int> scores = {-1, 60, 90, 105, 75};

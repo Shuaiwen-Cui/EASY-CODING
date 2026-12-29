@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 对比普通票和学生票价格
 
 class Ticket {
 public:

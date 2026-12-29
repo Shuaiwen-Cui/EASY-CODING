@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出起点到各顶点的最短距离
 
 enum { N = 5 };
 

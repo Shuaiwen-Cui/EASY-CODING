@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出指定列的和
 
 int main(void) {
     int a[][3] = {{2, 4, 6}, {3, 5, 7}};

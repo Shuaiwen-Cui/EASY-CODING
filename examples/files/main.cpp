@@ -1,8 +1,8 @@
-#include <chrono>
-#include <filesystem>
-#include <fstream>
-#include <iostream>
-#include <string>
+#include <chrono>  // 用 steady_clock 的计数组成目录名
+#include <filesystem>  // 用 filesystem 创建并清理临时目录
+#include <fstream>  // 用 ofstream 写文件，ifstream 读文件
+#include <iostream>  // 用 cout 输出记录条数和总销量
+#include <string>  // 用 to_string 把时钟计数转成文字
 
 int main() {
     namespace fs = std::filesystem;

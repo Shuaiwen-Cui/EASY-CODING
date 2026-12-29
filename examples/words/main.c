@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <string.h>
+#include <stdio.h>  // printf 输出单词和出现次数
+#include <string.h>  // strcmp 比较两个单词是否相同
 
 struct Entry {
     const char *word;

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出两次查询的区间和
 
 int main(void) {
     int a[] = {3, 1, 4, 2};

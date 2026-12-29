@@ -1,4 +1,4 @@
-from collections import deque
+from collections import deque  # 从队尾加入任务，从队头取出任务
 
 tasks = deque()
 for name in ["A", "B", "C"]:

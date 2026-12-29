@@ -1,7 +1,7 @@
-#include <cstddef>
-#include <iostream>
-#include <string>
-#include <vector>
+#include <cstddef>  // 用 size_t 记录最重包裹的下标
+#include <iostream>  // 用 cout 输出最重包裹的信息
+#include <string>  // 用 string 保存运单号和目的地
+#include <vector>  // 用 vector 保存多条包裹记录
 
 struct Parcel {
     std::string id;

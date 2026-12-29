@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出原始读数和校正值
 
 int adjust(int reading, int offset) {
     reading = reading + offset;

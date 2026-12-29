@@ -1,6 +1,6 @@
-#include <iostream>
-#include <sstream>
-#include <string>
+#include <iostream>  // 用 cin 读入记录，cout 输出结果
+#include <sstream>  // 用 istringstream 拆分一行数据
+#include <string>  // 用 string 保留编号开头的零
 
 int main() {
     const int offset = 3;

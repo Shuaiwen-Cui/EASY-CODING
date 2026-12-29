@@ -1,8 +1,8 @@
-#include <iostream>
-#include <queue>
-#include <string>
-#include <utility>
-#include <vector>
+#include <iostream>  // 用 cout 输出到达终点的最少步数
+#include <queue>  // 用 queue 逐层处理待访问的格子
+#include <string>  // 用 string 保存迷宫中的一行
+#include <utility>  // 用 pair 组合行列坐标和移动偏移量
+#include <vector>  // 用 vector 保存迷宫和距离表
 
 int shortest_path(const std::vector<std::string>& grid) {
     using Cell = std::pair<int, int>;

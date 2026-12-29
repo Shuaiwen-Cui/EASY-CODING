@@ -1,5 +1,5 @@
-#include <iomanip>
-#include <iostream>
+#include <iomanip>  // 用 setprecision 保留两位小数
+#include <iostream>  // 用 cout 输出整件数、余数和人均数量
 
 int main() {
     int pieces = 0x0A;

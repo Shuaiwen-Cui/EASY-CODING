@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include <stdio.h>  // printf 逐项输出平方数
+#include <stdlib.h>  // malloc 申请内存，free 释放内存
 
 int main(void) {
     size_t count = 3;

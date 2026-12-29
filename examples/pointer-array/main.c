@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出整个数组和选定区间的和
 
 int sum(const int *data, size_t length) {
     int total = 0;

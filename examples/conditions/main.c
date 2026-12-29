@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出温度判断结果
 
 int main(void) {
     int temp = 30;

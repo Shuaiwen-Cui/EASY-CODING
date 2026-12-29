@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 保存下标和有效条数
+#include <iostream>  // 用 cout 输出有效条数和总和
+#include <vector>  // 用 vector 按顺序保存设备读数
 
 int main() {
     const std::vector<int> readings = {4, -1, 3, 0, 9};

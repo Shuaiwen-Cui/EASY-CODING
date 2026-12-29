@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出最大嵌套深度，puts 提示括号不匹配
 
 int main(void) {
     char text[] = "(()())";

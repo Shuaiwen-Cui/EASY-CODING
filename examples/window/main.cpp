@@ -1,7 +1,7 @@
-#include <algorithm>
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <algorithm>  // 用 max 保留最大的窗口和
+#include <cstddef>  // 用 size_t 表示窗口宽度和下标
+#include <iostream>  // 用 cout 输出最大连续和
+#include <vector>  // 用 vector 保存窗口滑过的数据
 
 int main() {
     const std::vector<int> a = {2, 1, 5, 1, 3};

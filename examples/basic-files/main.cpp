@@ -1,7 +1,7 @@
-#include <iomanip>
-#include <iostream>
-#include <sstream>
-#include <string>
+#include <iomanip>  // 用 setprecision 保留一位小数
+#include <iostream>  // 用 cout 输出均值和跳过的行数
+#include <sstream>  // 用 istringstream 解析每行数据
+#include <string>  // 用 string 保存整行和多余字段
 
 int main() {
     // 用内存中的文本模拟文件，换行符分隔各条记录。

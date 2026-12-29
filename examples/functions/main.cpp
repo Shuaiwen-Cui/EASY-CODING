@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 输出校正前后的温度
 
 int adjust(int reading, int offset) {
     reading = reading + offset;

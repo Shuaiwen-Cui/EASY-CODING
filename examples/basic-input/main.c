@@ -1,11 +1,11 @@
 #if defined(_MSC_VER) && !defined(_CRT_SECURE_NO_WARNINGS)
 #define _CRT_SECURE_NO_WARNINGS
 #endif
-#include <errno.h>
-#include <limits.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+#include <errno.h>  // 用 errno 和 ERANGE 检查读数是否超出范围
+#include <limits.h>  // 用 LONG_MIN 和 LONG_MAX 检查校正时是否会溢出
+#include <stdio.h>  // fgets 读取一行，printf 输出校正结果
+#include <stdlib.h>  // strtol 把文本转成 long 整数
+#include <string.h>  // strchr 查找换行符，strtok 拆分字段
 
 int main(void) {
     const long offset = 3;

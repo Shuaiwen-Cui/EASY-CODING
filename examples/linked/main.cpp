@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 按链表顺序输出结点
 
 struct Node {
     char label;

@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 遍历顶点编号
+#include <iostream>  // 用 cout 输出每个顶点的度数
+#include <vector>  // 用嵌套的 vector 保存各顶点的邻居
 
 using Graph = std::vector<std::vector<int>>;
 

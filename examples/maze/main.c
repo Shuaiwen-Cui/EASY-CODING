@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出最短步数，puts 输出无解标记
 
 enum { ROWS = 3, COLS = 4 };
 

@@ -1,4 +1,4 @@
-from copy import deepcopy
+from copy import deepcopy  # 复制整份行程，包括每天的站点列表
 
 plan = [["A", "B"], ["C"]]
 alias = plan

@@ -1,10 +1,10 @@
 #if defined(_MSC_VER) && !defined(_CRT_SECURE_NO_WARNINGS)
 #define _CRT_SECURE_NO_WARNINGS
 #endif
-#include <ctype.h>
-#include <errno.h>
-#include <stdio.h>
-#include <stdlib.h>
+#include <ctype.h>  // isspace 判断数字后是否为空白字符
+#include <errno.h>  // 用 errno 和 ERANGE 检查整数转换是否越界
+#include <stdio.h>  // tmpfile 创建临时文件，fgets 逐行读取
+#include <stdlib.h>  // strtol 把行首的数字转换成 long 整数
 
 int parse_line(const char *line, long *value) {
     char *end;

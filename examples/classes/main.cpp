@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 显示预留前后的空位数
 
 class Reservation {
     int& available;

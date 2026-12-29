@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示气温下标
+#include <iostream>  // 用 cout 输出最暖的是第几天
+#include <vector>  // 用 vector 按天保存气温
 
 int main() {
     std::vector<int> t = {-8, -3, -6, -3};

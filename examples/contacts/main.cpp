@@ -1,6 +1,6 @@
-#include <iostream>
-#include <map>
-#include <string>
+#include <iostream>  // 用 cout 输出号码或未找到的提示
+#include <map>  // 用 map 按姓名查找和更新号码
+#include <string>  // 用 string 保存姓名和带前导零的号码
 
 int main() {
     std::map<std::string, std::string> contacts;

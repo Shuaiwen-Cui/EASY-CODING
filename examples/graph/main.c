@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出每个顶点的邻居数
 
 enum { N = 5 };
 

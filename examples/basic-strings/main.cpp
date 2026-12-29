@@ -1,5 +1,5 @@
-#include <iostream>
-#include <string>
+#include <iostream>  // 用 cout 输出设备型号和编号
+#include <string>  // 用 string 查找分隔符并截取两段
 
 int main() {
     const std::string label = "NODE-07";

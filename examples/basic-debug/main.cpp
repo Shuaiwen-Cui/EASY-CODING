@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 遍历数组下标
+#include <iostream>  // 用 cout 对比两种初值的结果
+#include <vector>  // 用 vector 保存待比较的负数
 
 int main() {
     const std::vector<int> a = {-8, -3, -6};

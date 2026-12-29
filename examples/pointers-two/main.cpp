@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示左右两个下标
+#include <iostream>  // 用 cout 输出配对的两个位置
+#include <vector>  // 用 vector 存放升序排列的整数
 
 int main() {
     const std::vector<int> a = {1, 2, 4, 7, 11};

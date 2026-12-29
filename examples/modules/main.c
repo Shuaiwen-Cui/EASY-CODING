@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出调整后的百分比
 
 // percent.h
 int clamp_percent(int value);

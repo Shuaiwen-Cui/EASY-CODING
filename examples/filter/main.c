@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 按指定小数位数输出滑动均值
 
 int main(void) {
     int readings[] = {18, 18, 27, 21, 15};

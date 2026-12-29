@@ -1,7 +1,7 @@
 #if defined(_MSC_VER) && !defined(_CRT_SECURE_NO_WARNINGS)
 #define _CRT_SECURE_NO_WARNINGS
 #endif
-#include <stdio.h>
+#include <stdio.h>  // scanf 读取行列数，printf 输出座位数
 
 int main(void) {
     int rows, cols;

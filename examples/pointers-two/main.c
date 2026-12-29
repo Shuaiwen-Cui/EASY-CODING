@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出两项的下标，puts 提示无解
 
 int main(void) {
     int a[] = {1, 2, 4, 7, 11};

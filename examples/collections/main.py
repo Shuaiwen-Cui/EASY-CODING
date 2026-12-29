@@ -1,4 +1,4 @@
-from collections import Counter, defaultdict, deque
+from collections import Counter, defaultdict, deque  # 分别用于计数、分组、排队
 
 tasks = deque([("A", 3), ("B", 2), ("A", 4)])
 counts = Counter()

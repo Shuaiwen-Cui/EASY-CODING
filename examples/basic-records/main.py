@@ -1,4 +1,4 @@
-from collections import namedtuple
+from collections import namedtuple  # 把编号、目的地和重量组成一条包裹记录
 
 Package = namedtuple("Package", ["id", "destination", "weight"])
 packages = [

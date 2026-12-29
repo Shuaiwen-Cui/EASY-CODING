@@ -1,5 +1,5 @@
-#include <iostream>
-#include <string>
+#include <iostream>  // 用 cin 读入一行，cout 输出拆分结果
+#include <string>  // 用 string 保存并拆分房间名和编号
 
 int main() {
     std::string line;

@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出第一个重复值，puts 提示无重复
 
 int main(void) {
     int values[] = {4, 7, 4, 2, 7};

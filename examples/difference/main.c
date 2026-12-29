@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出区间更新后的各项值
 
 void add_range(int diff[], int left, int right, int delta) {
     diff[left] += delta;

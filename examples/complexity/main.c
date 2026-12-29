@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>  // printf 输出三种查找方式的访问次数
 
 int main(void) {
     int a[] = {2, 4, 6, 8, 10, 12, 14, 16};

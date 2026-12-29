@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 输出递归求和的结果
 
 int sum_to(int n) {
     if (n <= 0) {

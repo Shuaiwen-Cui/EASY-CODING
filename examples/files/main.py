@@ -1,5 +1,5 @@
-from pathlib import Path
-from tempfile import TemporaryDirectory
+from pathlib import Path  # 拼接便签文件的路径并读写文本
+from tempfile import TemporaryDirectory  # 创建练习目录，退出时自动清理
 
 with TemporaryDirectory() as folder:
     path = Path(folder) / "notes.txt"

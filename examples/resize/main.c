@@ -1,5 +1,5 @@
-#include <stdio.h>
-#include <stdlib.h>
+#include <stdio.h>  // printf 输出扩容后的三个整数
+#include <stdlib.h>  // malloc 申请内存，realloc 扩容，free 释放内存
 
 int main(void) {
     int *data = malloc(2 * sizeof *data);

@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream>  // 用 cout 输出满盒数、余数和总盒数
 
 int main() {
     int pieces = 10;

@@ -1,6 +1,6 @@
-#include <cstddef>
-#include <iostream>
-#include <vector>
+#include <cstddef>  // 用 size_t 表示区间左右边界
+#include <iostream>  // 用 cout 输出更新后的各项数值
+#include <vector>  // 用 vector 存储差分数组
 
 int main() {
     const std::size_t n = 5;

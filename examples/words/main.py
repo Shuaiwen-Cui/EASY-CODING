@@ -1,4 +1,4 @@
-import re
+import re  # 提取连续的英文字母作为单词
 
 text = "Red, blue red! BLUE red."
 counts = {}

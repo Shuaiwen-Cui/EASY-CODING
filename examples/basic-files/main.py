@@ -1,5 +1,5 @@
-import re
-from tempfile import TemporaryFile
+import re  # 检查整行是否为整数
+from tempfile import TemporaryFile  # 创建临时文件，练习逐行读取数据
 
 sample = "18\nbad\n21\n"
 count = 0
