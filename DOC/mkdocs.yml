@@ -1,5 +1,5 @@
 site_name: EASY-CODING
-site_description: 编程基础与 C、C++、Python 三门独立教程。
+site_description: 编程基础与 C、C++、Python 三门独立教程，每门语言均含 ACM 机考练习。
 site_author: Shuaiwen Cui
 repo_name: GitHub
 repo_url: https://github.com/Shuaiwen-Cui/EASY-CODING

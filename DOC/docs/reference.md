@@ -19,6 +19,12 @@
 
 ## 输入输出
 
+| 机考练习 | 输入输出 | 字符串 |
+| --- | --- | --- |
+| C | [指定组数](c/exam-groups.md) · [读到 EOF](c/exam-eof.md) · [结束标记](c/exam-stop.md) | [整行读取](c/exam-lines.md) · [空白分词](c/exam-words.md) · [逗号分隔](c/exam-fields.md) |
+| C++ | [指定组数](cpp/exam-groups.md) · [读到 EOF](cpp/exam-eof.md) · [结束标记](cpp/exam-stop.md) | [整行读取](cpp/exam-lines.md) · [空白分词](cpp/exam-words.md) · [逗号分隔](cpp/exam-fields.md) |
+| Python | [指定组数](python/exam-groups.md) · [读到 EOF](python/exam-eof.md) · [结束标记](python/exam-stop.md) | [整行读取](python/exam-lines.md) · [空白分词](python/exam-words.md) · [逗号分隔](python/exam-fields.md) |
+
 读入 `18 21`，原样打印。C 和 C++ 的语句放在 `main` 内。
 
 === "Python"

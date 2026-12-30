@@ -69,6 +69,21 @@
 - [21 滑动均值](c/filter.md)
 - [22 传感器报告](c/sensor-project.md)
 
+### C 机考专项 { #c-exam }
+
+| 章节 | 练习内容 |
+| --- | --- |
+| [23 单组输入与输出](c/exam-pair.md) | 一行两个数 |
+| [24 指定组数 T](c/exam-groups.md) | 第一行给出测试组数 |
+| [25 读到文件结束 EOF](c/exam-eof.md) | 组数未知，读到输入结束 |
+| [26 遇到结束标记](c/exam-stop.md) | 读到 `0 0` 停止 |
+| [27 跨行读数组与空格输出](c/exam-array.md) | 读满 `n` 个数，控制行首行尾空格 |
+| [28 整行读取与字符统计](c/exam-lines.md) | 读完数字再读含空格的文本，保留空行 |
+| [29 按空白分词与拼接](c/exam-words.md) | 合并连续空格，倒序输出单词 |
+| [30 逗号分隔与空字段](c/exam-fields.md) | 保留前导零、连续逗号和行末空字段 |
+| [31 查找重叠子串](c/exam-find.md) | 从上一次命中的下一位继续找 |
+| [32 筛选成绩记录](c/exam-scores.md) | 混合读入编号、姓名和分数，按条件输出 |
+
 ## C++ { #cpp }
 
 - [14 引用与遍历](cpp/references.md)
@@ -82,6 +97,21 @@
 - [22 继承与多态](cpp/inheritance.md)
 - [23 日志统计](cpp/log-project.md)
 
+### C++ 机考专项 { #cpp-exam }
+
+| 章节 | 练习内容 |
+| --- | --- |
+| [24 单组输入与输出](cpp/exam-pair.md) | 一行两个数 |
+| [25 指定组数 T](cpp/exam-groups.md) | 第一行给出测试组数 |
+| [26 读到文件结束 EOF](cpp/exam-eof.md) | 组数未知，读到输入结束 |
+| [27 遇到结束标记](cpp/exam-stop.md) | 读到 `0 0` 停止 |
+| [28 跨行读数组与空格输出](cpp/exam-array.md) | 读满 `n` 个数，控制行首行尾空格 |
+| [29 整行读取与字符统计](cpp/exam-lines.md) | 读完数字再读含空格的文本，保留空行 |
+| [30 按空白分词与拼接](cpp/exam-words.md) | 合并连续空格，倒序输出单词 |
+| [31 逗号分隔与空字段](cpp/exam-fields.md) | 保留前导零、连续逗号和行末空字段 |
+| [32 查找重叠子串](cpp/exam-find.md) | 从上一次命中的下一位继续找 |
+| [33 筛选成绩记录](cpp/exam-scores.md) | 混合读入编号、姓名和分数，按条件输出 |
+
 ## Python
 
 - [14 列表复制](python/objects.md)
@@ -94,3 +124,18 @@
 - [21 模块与异常](python/modules.md)
 - [22 类与实例](python/classes.md)
 - [23 CSV 汇总](python/csv-project.md)
+
+### Python 机考专项 { #python-exam }
+
+| 章节 | 练习内容 |
+| --- | --- |
+| [24 单组输入与输出](python/exam-pair.md) | 一行两个数 |
+| [25 指定组数 T](python/exam-groups.md) | 第一行给出测试组数 |
+| [26 读到文件结束 EOF](python/exam-eof.md) | 组数未知，读到输入结束 |
+| [27 遇到结束标记](python/exam-stop.md) | 读到 `0 0` 停止 |
+| [28 跨行读数组与空格输出](python/exam-array.md) | 读满 `n` 个数，控制行首行尾空格 |
+| [29 整行读取与字符统计](python/exam-lines.md) | 读完数字再读含空格的文本，保留空行 |
+| [30 按空白分词与拼接](python/exam-words.md) | 合并连续空格，倒序输出单词 |
+| [31 逗号分隔与空字段](python/exam-fields.md) | 保留前导零、连续逗号和行末空字段 |
+| [32 查找重叠子串](python/exam-find.md) | 从上一次命中的下一位继续找 |
+| [33 筛选成绩记录](python/exam-scores.md) | 混合读入编号、姓名和分数，按条件输出 |

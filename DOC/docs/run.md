@@ -103,11 +103,27 @@
 | [C](c/input.md) / [C++](cpp/input.md) | `6 7` | `42` |
 | [Python](python/input.md) | `3 12` | `Total 36` |
 
+## 机考自测 { #exam }
+
+在完整仓库的根目录打开终端，首次运行先用 `python -m pip install -r DOC/requirements.txt` 安装读取题目所需的站点依赖。C 和 C++ 还需要上面的编译工具。
+
+在 [C](outline.md#c-exam)、[C++](outline.md#cpp-exam) 或 [Python](outline.md#python-exam) 的机考专项中选题，打开题目给出的 `Exercise` 文件，完成主程序并保存。下面三条命令任选一条，最后一个数字是本语言的机考题号（1～10）。例如第 6 题练习整行读取。
+
+~~~sh
+python tests/check_examples.py --exam c 6
+python tests/check_examples.py --exam cpp 6
+python tests/check_examples.py --exam python 6
+~~~
+
+脚本会在临时目录编译或运行你的程序，每组测试单独启动，自动提供标准输入。第 1 组是页面样例，随后检查边界情况。第一处不匹配会显示输入、预期和实际输出。看到 `'7 \n'` 和 `'7\n'`，说明前者多了一个空格。空字符串 `''` 表示完全没有输出，`'\n'` 表示一个空行。
+
+自测对应原题。做“再练一次”的变式时，按上面的运行命令手动输入数据并核对。
+
 ## 示例包
 
 解压后先选语言目录 `c`、`cpp` 或 `python`，再按章号找文件。
 
-- `lessons` 存语言课示例，编程基础前 5 章也用这里的代码。
+- `lessons` 存语言课示例，含各语言最后 10 章的机考题。编程基础前 5 章也用这里的代码。
 - `basics` 存编程基础第 6～39 章的示例。
 
 每个目录都有原始预期输出 `output.txt`。需要输入的示例另附 `input.txt`。

@@ -1,0 +1,12 @@
+diagram: strip
+stdin: 'I   love  ACM'
+output: 'ACM love I'
+cases:
+  - ["  one  two   \n", "two one\n"]
+  - ["ACM\n", "ACM\n"]
+  - ["   \n", "\n"]
+  - ["\n", "\n"]
+steps:
+  - ['*I ␣␣␣ love ␣␣ ACM', '*第一个词=I|词数=1', '遇到空格结束一个词，接下来的空格直接跳过。']
+  - ['~I ~␣␣␣ *love ~␣␣ *ACM', '*第二个词=love|*第三个词=ACM', '到达行尾时，最后一个单词也要保存。']
+  - ['*ACM *love *I', '*词数=3|分隔空格=2', '倒过来取单词，每个词内部的字母顺序保持原样。']

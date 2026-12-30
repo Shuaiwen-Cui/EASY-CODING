@@ -114,8 +114,8 @@
     },
   };
 
-  const withCode = root.dataset.section !== "basics";
   const sample = document.querySelector("#listing + .highlight pre code");
+  const withCode = sample !== null;
   const source = withCode ? sample.textContent.trimEnd().split("\n") : [];
   const escapeText = text => {
     const span = document.createElement("span");

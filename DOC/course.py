@@ -9,6 +9,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 from mkdocs.structure.files import File
 from mkdocs.utils.meta import get_data
+from yaml import safe_load
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "DOC" / "docs"
@@ -17,9 +18,9 @@ SECTIONS = {"basics": "编程基础", **LANGUAGES}
 EXTENSIONS = {"c": "c", "cpp": "cpp", "python": "py"}
 GROUPS = {
     "basics": {6: "基础语法", 14: "数据结构", 23: "常用算法", 35: "综合练习"},
-    "c": {6: "基础语法", 15: "指针与内存", 20: "编程实践"},
-    "cpp": {6: "基础语法", 14: "容器与算法", 21: "类与对象"},
-    "python": {6: "基础语法", 14: "对象与容器", 19: "标准库与实践"},
+    "c": {6: "基础语法", 15: "指针与内存", 20: "编程实践", 23: "机考专项"},
+    "cpp": {6: "基础语法", 14: "容器与算法", 21: "类与对象", 24: "机考专项"},
+    "python": {6: "基础语法", 14: "对象与容器", 19: "标准库与实践", 24: "机考专项"},
 }
 
 
@@ -31,14 +32,23 @@ class Lesson:
         if "chapter" not in self.meta or not self.body.startswith("# "):
             raise ValueError(f"{self.uri}: missing chapter metadata or heading")
         self.number = self.meta["chapter"]
+        self.exam = self.meta.get("exam")
+        if self.exam:
+            # Each language teaches its own syntax using the same inputs and trace.
+            data = ROOT / "examples" / self.slug / "exercise.yml"
+            self.meta.update(safe_load(data.read_text(encoding="utf-8")))
         self.title = self.body.splitlines()[0][2:]
         self.label = f"{self.number:02} {self.title}"
         self.sources = {}
         if "output" in self.meta:
-            languages = LANGUAGES if self.section == "basics" else [self.section]
+            languages = [self.section] if self.section in LANGUAGES else LANGUAGES
             for lang in languages:
                 name = f"main.{EXTENSIONS[lang]}"
                 self.sources[lang] = Path("examples", self.meta.get("example", self.slug), name)
+
+    def exercise_path(self):
+        folder = f"{self.exam:02}-{self.title}"
+        return Path("Exercise", LANGUAGES[self.section], "机考专项", folder, self.sources[self.section].name)
 
 
 def lessons():
@@ -111,6 +121,16 @@ def on_nav(nav, **kwargs):
     return nav
 
 
+def exam_sample(lesson):
+    return "\n\n".join([
+        f'**样例输入**\n\n~~~text\n{lesson.meta["stdin"]}\n~~~',
+        f'**样例输出**\n\n~~~text\n{lesson.meta["output"]}\n~~~',
+        f'**机考第 {lesson.exam:02} 题**　练习文件 `{lesson.exercise_path().as_posix()}`',
+        '保存后在项目根目录运行自测。首次使用见[运行指南](../run.md#exam)。',
+        f'~~~sh\npython tests/check_examples.py --exam {lesson.section} {lesson.exam}\n~~~',
+    ])
+
+
 def lesson_code(lesson):
     if not lesson.sources:
         links = "　 / 　".join(
@@ -118,7 +138,7 @@ def lesson_code(lesson):
         )
         return f"**示例代码**　{links}"
 
-    parts = ["## 完整代码 { #listing }"]
+    parts = []
     for lang, path in lesson.sources.items():
         source = (ROOT / path).read_text(encoding="utf-8").rstrip()
         code = (
@@ -129,6 +149,10 @@ def lesson_code(lesson):
             code = f'=== "{LANGUAGES[lang]}"\n\n' + indent(code, "    ")
         parts.append(code)
 
+    if lesson.exam:
+        return '??? tip "写完再核对 · 参考程序"\n\n' + indent("\n\n".join(parts), "    ")
+
+    parts.insert(0, "## 完整代码 { #listing }")
     if "stdin" in lesson.meta:
         parts.append(f'**示例输入**　运行后粘贴到终端，按回车。\n\n~~~text\n{lesson.meta["stdin"]}\n~~~')
     parts.append(f'**示例输出**\n{{ .example-result }}\n\n~~~text\n{lesson.meta["output"]}\n~~~')
@@ -147,6 +171,8 @@ def on_page_markdown(markdown, page, **kwargs):
     if not lesson:
         return markdown
     page.meta["title"] = f"{SECTIONS[lesson.section]} · {lesson.label}"
+    if lesson.exam:
+        markdown = markdown.replace("<!-- sample -->", exam_sample(lesson))
     markdown = markdown.replace(f"# {lesson.title}\n", f"# {lesson.label} {{ #{lesson.number} }}\n", 1)
     data = {key: lesson.meta[key] for key in ("diagram", "steps", "nodes", "edges") if key in lesson.meta}
     model = escape(json.dumps(data, ensure_ascii=False))
