@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 40 40" width="40" height="40">
+  <title>EASY-CODING</title>
+  <rect x="-4" y="-4" width="40" height="40" rx="9" fill="#3f51b5"/>
+  <path d="m9 10-6 6 6 6m14-12 6 6-6 6" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <path d="M17 4h6l-6 10h4l-10 15 3-11h-4z" fill="#ffda67"/>
+</svg>
