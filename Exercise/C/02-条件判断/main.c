@@ -1,9 +1,52 @@
-// 02 条件判断
-// 教程：../../../DOC/docs/c/conditions.md
+// #include <stdio.h>
+
+// int main(void)
+// {
+//     float temp;
+
+//     printf("please input temperature: ");
+
+//     if(scanf("%f",&temp) != 1)
+//     {
+//         printf("Wrong input!\n");
+//     }
+    
+//     if (temp <= 5)
+//     {
+//         printf("Cold!\n");
+//     }
+//     else
+//     {
+//         printf("Mild!\n");
+//     }
+
+//     return 0;
+
+
+
+// }
 
 #include <stdio.h>
+#include <stdlib.h>
 
-int main(void) {
-    // TODO: 在这里完成本章练习。
+int main(int argc, char *argv[])
+{
+    if (argc != 2)
+    {
+        printf("please input a temperature: \n");
+        return 1;
+    }
+
+    float temp = atof(argv[1]);
+
+    if (temp <= 5)
+    {
+        printf("Cold!");
+    }
+    else
+    {
+        printf("Mild");
+    }
+
     return 0;
 }

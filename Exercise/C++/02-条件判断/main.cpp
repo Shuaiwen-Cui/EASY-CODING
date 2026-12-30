@@ -4,6 +4,8 @@
 #include <iostream>
 
 int main() {
-    // TODO: 在这里完成本章练习。
+    
+    std::cout << "input temperature :" 
+
     return 0;
 }
